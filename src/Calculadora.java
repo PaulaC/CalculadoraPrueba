@@ -4,7 +4,7 @@ public class Calculadora {
 
         public static void main(String[] args) {
             Scanner sc = new Scanner(System.in);
-            double num1, num2, resultado;
+            double num1, num2, num3, resultado;
             char operador;
 
             System.out.println("=== Calculadora Sencilla ===");
@@ -16,6 +16,10 @@ public class Calculadora {
 
             System.out.print("Introduce el segundo número: ");
             num2 = sc.nextDouble();
+
+            //Para la segunda versión del proyecto añadimos otro número
+            System.out.print("Introduce el tercer número: ");
+            num3 = sc.nextDouble();
 
             switch (operador) {
                 case '+':
