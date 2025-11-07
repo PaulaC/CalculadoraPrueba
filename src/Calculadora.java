@@ -17,9 +17,6 @@ public class Calculadora {
             System.out.print("Introduce el segundo número: ");
             num2 = sc.nextDouble();
 
-            //Para la segunda versión del proyecto añadimos otro número
-            System.out.print("Introduce el tercer número: ");
-            num3 = sc.nextDouble();
 
             switch (operador) {
                 case '+':
